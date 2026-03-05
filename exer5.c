@@ -1,0 +1,57 @@
+#include <stdio.h>
+int main() {
+char letra1 = 'A';
+char letra2 = 'B';
+char letra3 = 'C';
+char letra4 = 'D';
+char letra5 = 'E';
+char letra6 = 'F';
+char letra7 = 'G';
+char letra8 = 'H';
+char letra9 = 'I';
+char letra10 = 'J';
+char letra11 = 'K';
+char letra12 = 'L';
+char letra13 = 'M';
+char letra14 = 'N';
+char letra15 = 'O';
+char letra16 = 'P';
+char letra17 = 'Q';
+char letra18 = 'R';
+char letra19 = 'S';
+char letra20 = 'T';
+char letra21 = 'U';
+char letra22 = 'V';
+char letra23 = 'W';
+char letra24 = 'X';
+char letra25 = 'Y';
+char letra26 = 'Z';
+// trocar para %d
+printf("letra: %c\n",letra1);
+printf("letra: %c\n",letra2);
+printf("letra: %c\n",letra3);
+printf("letra: %c\n",letra4);
+printf("letra: %c\n",letra5);
+printf("letra: %c\n",letra6);
+printf("letra: %c\n",letra7);
+printf("letra: %c\n",letra8);
+printf("letra: %c\n",letra9);
+printf("letra: %c\n",letra10);
+printf("letra: %c\n",letra11);
+printf("letra: %c\n",letra12);
+printf("letra: %c\n",letra13);
+printf("letra: %c\n",letra14);
+printf("letra: %c\n",letra15);
+printf("letra: %c\n",letra16);
+printf("letra: %c\n",letra17);
+printf("letra: %c\n",letra18);
+printf("letra: %c\n",letra19);
+printf("letra: %c\n",letra20);
+printf("letra: %c\n",letra21);
+printf("letra: %c\n",letra22);
+printf("letra: %c\n",letra23);
+printf("letra: %c\n",letra24);
+printf("letra: %c\n",letra25);
+printf("letra: %c\n",letra26);
+return 0;
+}
